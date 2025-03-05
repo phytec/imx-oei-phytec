@@ -22,7 +22,7 @@ INCLUDE +=  \
 OBJS += \
 	$(OUT)/board.o
 
-ifeq ($(DEBUG),1)
+ifeq ($(CONSOLE),1)
 OBJS += \
 	$(OUT)/pin_mux.o
 endif

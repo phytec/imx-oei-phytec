@@ -11,7 +11,7 @@
 #include "fsl_ccm.h"
 #include "fsl_clock.h"
 
-#if defined(DEBUG)
+#if defined(CONSOLE)
 /*******************************************************************************
  * Variables
  ******************************************************************************/
@@ -88,7 +88,7 @@ void BOARD_InitDebugConsole(void)
 void BOARD_InitHardware(void)
 {
     Clock_Init();
-#if defined(DEBUG)
+#if defined(CONSOLE)
     BOARD_InitPins();
     BOARD_InitDebugConsole();
 #endif
