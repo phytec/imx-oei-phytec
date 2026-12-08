@@ -64,8 +64,8 @@ endif
 ifdef board
     SOM := $(board)
 endif
-# Default to mx95libra
-SOM ?= mx95libra
+# Default to imx95-phyflex-fpsc-g
+SOM ?= imx95-phyflex-fpsc-g
 
 PHYTEC_SOM_DETECTION ?= 0
 
@@ -171,7 +171,7 @@ help :
 	@/bin/echo -e "\tclean          : remove all build files"
 	@/bin/echo -e "\treally-clean   : remove build directory\n"
 	@/bin/echo -e "\nOptions:"
-	@/bin/echo -e "\tboard=mx95lp5/mx95lp4x/mx95lp4x-15/mx95libra	: the board,            default: mx95libra"
+	@/bin/echo -e "\tboard=mx95lp5/mx95lp4x/mx95lp4x-15/imx95-phyflex-fpsc-g	: the board,            default: imx95-phyflex-fpsc-g"
 	@/bin/echo -e "\tboard=mx943lp5-19/mx943lp4-19/mx943lp4-15	: the board,            "
 	@/bin/echo -e "\toei=ddr/tcm                         		: OEI type,             default: ddr"
 	@/bin/echo -e "\tr=A0/B0                             		: SOC revision,         default: B0"
