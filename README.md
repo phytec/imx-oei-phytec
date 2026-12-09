@@ -45,16 +45,16 @@ Compiling an OEI Image
 
 For example to build DDR OEI, in the top directory of the code base (e.g. imx-oei):
 
-    make board=mx95libra oei=ddr DEBUG=1
+    make board=imx95-phyflex-fpsc-g oei=ddr DEBUG=1
 
-Copy the resulting binary image file, *build/mx95libra/ddr/oei-m33-ddr.bin*, to the iMX95 directory of the
+Copy the resulting binary image file, *build/imx95-phyflex-fpsc-g/ddr/oei-m33-ddr.bin*, to the iMX95 directory of the
 [mkimage tool](https://github.com/nxp-imx/imx-mkimage).
 
 Similarly, to build TCM init OEI, in the top directory of the code base (e.g. imx-oei):
 
-    make board=mx95libra oei=tcm DEBUG=1
+    make board=imx95-phyflex-fpsc-g oei=tcm DEBUG=1
 
-Then copy the resulting binary image file, *build/mx95libra/tcm/oei-m33-tcm.bin*, to the iMX95 directory of the
+Then copy the resulting binary image file, *build/imx95-phyflex-fpsc-g/tcm/oei-m33-tcm.bin*, to the iMX95 directory of the
 [mkimage tool](https://github.com/nxp-imx/imx-mkimage). Build a boot container using mkimage, program
 it to the boot device, and boot the board. The OEI will display debug messages on the M33 debug
 UART.
